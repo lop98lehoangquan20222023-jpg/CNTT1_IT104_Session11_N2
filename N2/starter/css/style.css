@@ -94,7 +94,7 @@ h2 {
   background-color: #14365d;
 }
 
-@media (min-width: 768px) {
+@media screen and (min-width: 768px) {
   .site-header {
     flex-direction: row;
     justify-content: space-between;
@@ -108,7 +108,7 @@ h2 {
   }
 }
 
-@media (min-width: 1024px) {
+@media screen and (min-width: 1024px) {
   .site-nav ul {
     gap: 2rem;
   }
